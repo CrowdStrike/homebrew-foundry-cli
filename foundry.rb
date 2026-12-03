@@ -5,14 +5,14 @@
 class Foundry < Formula
   desc ""
   homepage ""
-  version "2.1.2"
+  version "2.1.3"
 
   depends_on "git" => :optional
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://assets.foundry.crowdstrike.com/cli/latest/foundry_Darwin_arm64.tar.gz"
-      sha256 "2086ebd10faabbe115757acbf0be15a08e360a1c6f3afe203974ffb9620bcd3e"
+      sha256 "f42ed0426b953136585a2db054256b0bdd73e000cacf055bf16668c76424f5ce"
 
       def install
         bin.install "foundry"
@@ -20,7 +20,7 @@ class Foundry < Formula
     end
     if Hardware::CPU.intel?
       url "https://assets.foundry.crowdstrike.com/cli/latest/foundry_Darwin_x86_64.tar.gz"
-      sha256 "f9aadf93ac7d7c81f38f51f0014b713a19ef803eadd3a59a0585cfe87582a96c"
+      sha256 "392196f5c26ae71e42593ec578dba0019e40bc20628a4de36bad0f7b04a5cd29"
 
       def install
         bin.install "foundry"
@@ -31,7 +31,7 @@ class Foundry < Formula
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://assets.foundry.crowdstrike.com/cli/latest/foundry_Linux_arm64.tar.gz"
-      sha256 "191418cf26b89f0ae199de60bb33eb0bb605c725c3019b6b84d2aa1cce1410a3"
+      sha256 "24801c87bd4e7e55640d59e43829e0d0364ad08268b51d61fcf31ce7ddd7295e"
 
       def install
         bin.install "foundry"
@@ -39,7 +39,7 @@ class Foundry < Formula
     end
     if Hardware::CPU.intel?
       url "https://assets.foundry.crowdstrike.com/cli/latest/foundry_Linux_x86_64.tar.gz"
-      sha256 "f3a38c337bd2091fda858e3901b66c35a50f572e52268796e3b4e4c3cb678507"
+      sha256 "eb83634ba79c03c4bc6083230ebe27aa9fb97040205a4d4fd9e2c37b8b2ac5ac"
 
       def install
         bin.install "foundry"
